@@ -340,6 +340,73 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<!-- Sunshine Tropical Cookie Consent -->
+<section
+    id="sth-cookie-banner"
+    class="sth-cookie-banner"
+    aria-labelledby="sth-cookie-title"
+    hidden
+>
+    <div class="sth-cookie-content">
 
+        <h2 id="sth-cookie-title">
+            Your Privacy Matters
+        </h2>
+
+        <p>
+            We use essential website functionality and
+            optional analytics to improve your browsing
+            experience. You can choose whether to allow
+            optional analytics.
+        </p>
+
+        <a
+            href="/privacy.html"
+            class="sth-cookie-policy"
+        >
+            Read our Privacy Policy
+        </a>
+
+        <div class="sth-cookie-actions">
+
+            <button
+                type="button"
+                id="sth-cookie-reject"
+                class="sth-cookie-btn sth-cookie-reject"
+            >
+                Reject Optional
+            </button>
+
+            <button
+                type="button"
+                id="sth-cookie-accept"
+                class="sth-cookie-btn sth-cookie-accept"
+            >
+                Accept Analytics
+            </button>
+
+        </div>
+
+    </div>
+</section>
+
+<button
+    type="button"
+    id="sth-cookie-settings"
+    class="sth-cookie-settings"
+    aria-controls="sth-cookie-banner"
+    aria-expanded="false"
+    hidden
+>
+    Privacy Settings
+</button>
+
+<script
+    id="sth-consent-script"
+    src="/js/cookie-consent.js"
+    data-analytics-approved="false"
+    defer
+></script>
+<!-- End Sunshine Tropical Cookie Consent -->
 </body>
 </html>
